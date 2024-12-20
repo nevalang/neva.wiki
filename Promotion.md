@@ -1,4 +1,6 @@
-# Marketing Resources
+# Resources
+
+Platforms, forums, messengers, channels, web-sites, servers, etc.
 
 ## Reddit
 
@@ -27,3 +29,4 @@
 ## Slack (TODO)
 
 - [ ] Gophers ~9k: showandtell
+
