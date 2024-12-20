@@ -1,6 +1,14 @@
 # Resources
 
-Platforms, forums, messengers, channels, web-sites, servers, etc.
+Each week we must ship new release and promote it through the channels. The goal is to find new community members - potential users and contributors. To do so we write posts and publish them online. Each post must follow guideline:
+
+- Must introduce Nevalang and mention its killer-features
+- Include links to social networks
+- Briefly describe the update
+- Not sound fancy or official, be rather short and as easy to read as possible
+- And finally - must reflect the spirit of the platform and community we send our post to
+
+Basically we need to sound like just some dude who tries to make the world better... Which we kinda are!
 
 ## Reddit
 
@@ -29,4 +37,10 @@ Platforms, forums, messengers, channels, web-sites, servers, etc.
 ## Slack (TODO)
 
 - [ ] Gophers ~9k: showandtell
+
+## X (Twitter)
+
+Tweets should mention hot topics
+
+- [ ] https://x.com/neva_language
 
