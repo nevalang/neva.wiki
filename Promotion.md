@@ -44,3 +44,18 @@ Tweets should mention hot topics
 
 - [ ] https://x.com/neva_language
 
+# Potential Improvements
+
+Hashtags to find more resources
+
+```
+programming languages, compilers, programming in general, functional and/or reactive programming, immutable programming, concurrency and parallelism, distributed computations, stream processing, real-time computations, backend and web-development, declarative programming, Go programming language, programming of the future, open-source, next-gen programming, dataflow and flow-based programming
+```
+
+Other
+
+- Twitter - Engage into conversations
+- Reddit - Make sure post contains engagement - e.g. asking for feedback
+- Media files like video, gif, screenshots can increase engagement
+- Try to write about pain you solve
+- Try to automate piece by piece
