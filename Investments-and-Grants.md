@@ -10,6 +10,6 @@
 - [Techstars](https://www.techstars.com/)
 - [OpenAI Startup Fund](https://openai.com/) (Nevalang as LLM-friendly language)
 
-...
+---
 
 To be done...
