@@ -18,6 +18,7 @@ Basically we need to sound like just some dude who tries to make the world bette
 - [ ] Programming (only links)
 - [ ] Open Source (not allow discord links)
 - [ ] Go (no crossposts)
+- [ ] Self-hosted
 
 ## Discord
 
