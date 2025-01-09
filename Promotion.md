@@ -55,7 +55,8 @@ Tweets should mention hot topics
 
 ## Utilize More Resources
 
-Examples: Quora, Slack, Medium, Devto, Habr, VCru, Gitter, Substack, etc.
+1. DEV.to / Hackernoon / Medium / Hashnode
+2. Slack, Habr, VCru, Gitter, Substack, Quora
 
 **Related hash-tags**
 
