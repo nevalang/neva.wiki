@@ -57,6 +57,7 @@ Tweets should mention hot topics
 
 1. DEV.to / Hackernoon / Medium / Hashnode
 2. Slack, Habr, VCru, Gitter, Substack, Quora
+3. https://lemmy.world/
 
 **Related hash-tags**
 
