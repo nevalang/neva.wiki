@@ -13,7 +13,7 @@ Basically we need to sound like just some dude who tries to make the world bette
 ## Reddit
 
 - [ ] Nevalang
-- [ ] Programming Languages
+- [ ] Programming Languages (be careful)
 - [ ] Compilers
 - [ ] Programming (only links)
 - [ ] Open Source (not allow discord links)
