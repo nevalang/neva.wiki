@@ -13,27 +13,27 @@ Basically we need to sound like just some dude who tries to make the world bette
 ## Reddit
 
 - [ ] Nevalang
-- [ ] Programming Languages (be careful)
+- [ ] Programming Languages
 - [ ] Compilers
 - [ ] Programming (only links)
 - [ ] Open Source (not allow discord links)
 - [ ] Go (no crossposts)
-- [ ] Self-hosted
 
 ## Discord
 
-- [ ] FBP: fbp in go, fbp in the wild
+- [ ] FBP
 - [ ] PS (programming simplicity) - links
-- [ ] V: langauges
+- [ ] V: languages
 - [ ] Zig: pet-languages
 - [ ] Programming Languages - hey look
 - [ ] Low Level Language Developers Hangout - showcase
-- [ ] Handmade network - project showcase
+- [ ] Handmade network - project showcase (only projects built with Neva)
 - [ ] Go: community showcase
 
 ## Telegram
 
 - [ ] Nevalang
+- [ ] Код и Копуста
 
 ## Slack (TODO)
 
