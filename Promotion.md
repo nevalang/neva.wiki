@@ -12,12 +12,13 @@ Basically we need to sound like just some dude who tries to make the world bette
 
 ## Reddit
 
-- [ ] Nevalang
-- [ ] Programming Languages
-- [ ] Compilers
-- [ ] Programming (only links)
-- [ ] Open Source (not allow discord links)
-- [ ] Go (no crossposts)
+- [ ] `r/nevalang` Nevalang
+- [ ] `r/programminglanguages` Programming Languages
+- [ ] `r/compilers` Compilers
+- [ ] `r/programming` Programming (only links)
+- [ ] `r/opensource` Open Source (not allow discord links)
+- [ ] `r/golang` (no crossposts)
+- [ ] `r/functionalprogramming`
 
 ## Discord
 
