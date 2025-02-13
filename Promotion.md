@@ -43,11 +43,11 @@ Basically we need to sound like just some dude who tries to make the world bette
 
 - [ ] Gophers ~9k: showandtell
 
-## X (Twitter)
-
-Tweets should mention hot topics
+## Other
 
 - [ ] https://x.com/neva_language
+- [ ] https://techhub.social/@emil14
+
 
 # Potential Improvements
 
