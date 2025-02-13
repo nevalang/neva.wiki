@@ -10,6 +10,12 @@ Each week we must ship new release and promote it through the channels. The goal
 
 Basically we need to sound like just some dude who tries to make the world better... Which we kinda are!
 
+## Articles
+
+- [ ] dev.to
+- [ ] medium.com
+- [ ] habr.com
+
 ## Reddit
 
 - [ ] `r/programminglanguages`
@@ -59,8 +65,8 @@ Basically we need to sound like just some dude who tries to make the world bette
 
 ## Utilize More Resources
 
-1. DEV.to / Hackernoon / Medium / Hashnode
-2. Slack, Habr, VCru, Gitter, Substack, Quora
+1. Hackernoon / Hashnode
+2. Slack, VCru, Gitter, Substack, Quora
 3. https://lemmy.world/
 
 **Related hash-tags**
