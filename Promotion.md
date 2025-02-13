@@ -15,7 +15,8 @@ Basically we need to sound like just some dude who tries to make the world bette
 - [ ] `r/programminglanguages`
 - [ ] `r/compilers`
 - [ ] `r/programming` - only links
-- [ ] `r/opensource` - not allow discord links, might ban for frequency
+- [ ] `r/opensource` - not allow discord links, once per month, only big updates (banned atm)
+- [ ] `r/foss` - same as "opensource"
 - [ ] `r/golang` - no crossposts
 - [ ] `r/functionalprogramming`
 - [ ] `r/nevalang` (post links to other posts and ask to like them)
