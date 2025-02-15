@@ -18,6 +18,7 @@ Basically we need to sound like just some dude who tries to make the world bette
 
 ## Reddit
 
+- [ ] `r/nevalang`
 - [ ] `r/programminglanguages`
 - [ ] `r/compilers`
 - [ ] `r/programming` - only links
@@ -25,12 +26,13 @@ Basically we need to sound like just some dude who tries to make the world bette
 - [ ] `r/foss` - same as "opensource"
 - [ ] `r/golang` - no crossposts
 - [ ] `r/functionalprogramming`
-- [ ] `r/nevalang` (post links to other posts and ask to like them)
+
 
 **Ask discord members to like these posts**
 
 ## Discord
 
+- [ ] Nevalang (post links and ask support, remove links for prev release)
 - [ ] FBP
 - [ ] PS (programming simplicity) - links
 - [ ] V: languages
