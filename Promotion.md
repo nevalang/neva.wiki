@@ -51,6 +51,10 @@ Basically we need to sound like just some dude who tries to make the world bette
 
 - [ ] Gophers ~9k: showandtell
 
+## Linkedin
+
+- [ ] Emil Valeev page
+
 ## Other
 
 - [ ] https://x.com/neva_language
