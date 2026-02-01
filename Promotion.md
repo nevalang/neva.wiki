@@ -60,20 +60,17 @@ Basically we need to sound like just some dude who tries to make the world bette
 - [ ] https://x.com/efvaleev94
 - [ ] https://techhub.social/@emil14
 
+# Tips
 
-# Potential Improvements
-
-- Twitter - Engage into conversations
-- Reddit - Make sure post contains engagement - e.g. asking for feedback
-- Media files like video, gif, screenshots can increase engagement
-- Try to write about pain you solve
-- Try to automate piece by piece
+- Reddit - Make sure post contains engagement (e.g. asking for feedback)
+- Media (video, gif, screenshots) increases engagement
+- Write about pain you solve
+- Automate piece by piece
 
 ## Utilize More Resources
 
 1. Hackernoon / Hashnode
 2. Slack, VCru, Gitter, Substack, Quora
-3. https://lemmy.world/
 
 **Related hash-tags**
 
