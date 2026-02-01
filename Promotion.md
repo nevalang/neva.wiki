@@ -18,15 +18,15 @@ Basically we need to sound like just some dude who tries to make the world bette
 
 ## Reddit
 
-- [ ] `r/nevalang`
+- [ ] `r/nevalang` (banned)
 - [ ] `r/programminglanguages`
+- [ ] [r/Visual_Programming](https://www.reddit.com/r/Visual_Programming/)
 - [ ] `r/compilers`
 - [ ] `r/programming` - only links
 - [ ] `r/opensource` - not allow discord links, once per month, only big updates (banned atm)
 - [ ] `r/foss` - same as "opensource"
 - [ ] `r/golang` - no crossposts
 - [ ] `r/functionalprogramming`
-
 
 **Ask discord members to like these posts**
 
